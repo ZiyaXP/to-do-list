@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TO DO LIST</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <h1 class="title"><span>TO DO LIST</span></h1>
+        <h3 class="subtitle">Manage your tasks efficiently</h3>
+    </header>
+    
+    <main>
+        <section class="todo-section">
+            <div class="todo-container">
+                <input class="task-input" type="text" id="task-input" placeholder="Add a new task...">
+                <button class="task-btn" id="add-task-btn">ADD</button>
+            </div>
+            <p class="error-message" id="error-message"></p>
+            <div class="task-list-container">
+                <ul class="task-list" id="task-list"></ul>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
